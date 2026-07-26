@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  overflow-x: hidden;
+  background: #f4f7ff;
+}
+
+
+/* ================= MAIN CONTENT FIX ================= */
+
+.main-content {
+  margin-left: 60px;   /* same as sidebar width */
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  box-sizing: border-box;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 60px; /* match collapsed sidebar */
+  }
+}

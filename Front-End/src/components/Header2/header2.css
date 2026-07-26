@@ -1,0 +1,30 @@
+.header2{
+    height: 450px;
+
+    /* Navy Blue Gradient + Image */
+    background-image: 
+        linear-gradient(
+            rgba(13, 13, 130, 0.75), 
+            rgba(0, 0, 64, 0.75)
+        ),
+        url('../../assets/blog-image5.webp');
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+    padding-top: 172px;
+    color: white;
+}
+
+.header2_text{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.header2_text H5{
+    color: whitesmoke;
+}

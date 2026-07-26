@@ -1,0 +1,81 @@
+/* ============================= */
+/* OFFER SECTION (YOUR CODE) */
+/* ============================= */
+
+.offer_container {
+  background-color: #FDFDFD;
+  height: 550px;
+}
+
+.box_div{
+    display: grid;
+    grid-template-columns: repeat(3, 0.3fr);
+    gap: 23px;
+    margin-left: 83px;
+}
+
+.box_inner_div{
+    background-color: #305CCC;
+    height: 253px;
+    padding: 22px;
+}
+
+.box_inner_div h3{
+ font-size: x-large;
+}
+
+.box_inner_div p{
+    color: gainsboro;
+    font-size: larger;
+}
+
+.box_inner_div:hover{
+    background-color: black;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .offer_container {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .box_div {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 0;
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .offer_container {
+    padding: 40px 15px;
+  }
+
+  .box_div {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+    gap: 15px;
+  }
+
+  .box_inner_div {
+    height: auto;
+  }
+
+  .box_inner_div h3 {
+    font-size: large;
+  }
+
+  .box_inner_div p {
+    font-size: medium;
+  }
+}

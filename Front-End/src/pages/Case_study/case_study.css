@@ -1,0 +1,75 @@
+/* ============================= */
+/* CASE STUDY SECTION (YOUR CODE) */
+/* ============================= */
+
+.case_study_container{
+    background-color: #F6F6F6;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.case_study_box{
+    width: 27%;
+    height: 450px;
+    background-color: bisque;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding-top: 330px;
+    color: white;
+}
+
+.case_study_img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.case_study_box h4,
+.case_study_box h2{
+    position: relative;
+    z-index: 2;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .case_study_container {
+    gap: 18px;
+    padding: 70px 20px;
+  }
+
+  .case_study_box {
+    width: 45%;
+    height: 420px;
+    padding-top: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .case_study_container {
+    flex-direction: column;
+    padding: 50px 15px;
+    gap: 15px;
+  }
+
+  .case_study_box {
+    width: 100%;
+    height: 380px;
+    padding-top: 260px;
+  }
+}

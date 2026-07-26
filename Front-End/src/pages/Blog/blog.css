@@ -1,0 +1,70 @@
+/* ============================= */
+/* BLOG MAIN DIV */
+/* ============================= */
+
+.blog_main_div{
+    background-color: #FFFFFF;
+    /* height: 1030px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* ============================= */
+/* BLOG CARD */
+/* ============================= */
+
+.blog_inner_div{
+    width: 26%;
+    height: 405px;
+    background-color: whitesmoke;
+    padding: 18px;
+}
+
+.blog_inner_div img{
+    width: 100%;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .blog_main_div {
+    gap: 15px;
+  }
+
+  .blog_inner_div {
+    width: 45%;
+    height: auto;
+  }
+
+  .blog_inner_div img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .blog_main_div {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .blog_inner_div {
+    width: 90%;
+    height: auto;
+  }
+
+  .blog_inner_div img {
+    width: 100%;
+    height: auto;
+  }
+}

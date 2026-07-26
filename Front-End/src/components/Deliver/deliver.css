@@ -1,0 +1,116 @@
+/* ============================= */
+/* DELIVER SECTION (YOUR CODE) */
+/* ============================= */
+
+.deliver_container {
+  background-color: #F6F6F6;
+  height: 650px;
+}
+
+.deliver_boxes_container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-items: center;
+  padding-top: 33px;
+}
+
+/* Initial state for boxes */
+.deliver_box {
+  background-color: aquamarine;
+  position: relative;
+  width: 83%;
+  height: 300px;
+  text-align: center;
+  border-radius: 10px;
+  padding-top: 175px;
+
+  transform: translateY(50px) scale(0.95);
+  opacity: 0;
+
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.deliver_box_text h2,
+.deliver_box_text h4{
+  font-size: 21px;
+  font-weight: bold;
+  color: whitesmoke;
+}
+
+.deliver_box_text h4{
+  color: #305CCC;
+}
+
+.deliver_box.active {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.deliver_boxes_container .deliver_box:nth-child(1) { transition-delay: 0s; }
+.deliver_boxes_container .deliver_box:nth-child(2) { transition-delay: 0.2s; }
+.deliver_boxes_container .deliver_box:nth-child(3) { transition-delay: 0.4s; }
+.deliver_boxes_container .deliver_box:nth-child(4) { transition-delay: 0.6s; }
+
+.deliver_box_img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.deliver_box_text {
+  position: relative;
+  z-index: 1;
+  padding-top: 50px;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .deliver_container {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .deliver_boxes_container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .deliver_box {
+    width: 90%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .deliver_container {
+    height: auto;
+    padding: 40px 15px;
+  }
+
+  .deliver_boxes_container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .deliver_box {
+    width: 100%;
+    height: 280px;
+    padding-top: 150px;
+  }
+
+  .deliver_box_text h2,
+  .deliver_box_text h4 {
+    font-size: 18px;
+  }
+}

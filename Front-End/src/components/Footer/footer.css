@@ -1,0 +1,61 @@
+/* ============================= */
+/* FOOTER (YOUR CODE) */
+/* ============================= */
+
+footer{
+    background-color: #0F0D1D;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_div{
+    /* background-color: bisque; */
+    width: 21%;
+    height: 245px;
+    padding-left: 12px;
+    color: whitesmoke;
+}
+
+.footer_div ul li{
+   list-style: none;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  footer {
+    height: auto;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer_div {
+    width: 45%;
+    height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  footer {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 15px;
+    gap: 25px;
+  }
+
+  .footer_div {
+    width: 100%;
+    height: auto;
+    padding-left: 0;
+    text-align: left;
+  }
+}

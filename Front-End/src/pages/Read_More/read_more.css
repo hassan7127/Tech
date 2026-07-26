@@ -1,0 +1,147 @@
+/* ============================= */
+/* READ MORE SECTION (YOUR CODE) */
+/* ============================= */
+
+.read_more_container{
+    /* background-color: rgb(226, 211, 43); */
+    height: 1920px;
+    padding: 83px;
+}
+
+.read_more_img_div{
+    /* background-color: blue; */
+    width: 84%;
+    height: 450px;
+}
+
+.read_more_img_div img{
+    width: 70%;
+    height: 450px;
+    border-radius: 22px;
+}
+
+.read_more_text1{
+    /* background-color: bisque; */
+    width: 84%;
+    height: 300px;
+}
+
+.read_more_text2{
+    /* background-color: chartreuse; */
+    width: 84%;
+    height: 300px;
+}
+
+.read_more_text3{
+    /* background-color: rgb(165, 108, 42); */
+    width: 84%;
+    height: 200px;
+}
+
+.read_more_p{
+    font-size: medium;
+    line-height: 1.7;
+}
+
+.read_more_text2 ul{
+    color: gray;
+    padding-left: 26px;
+}
+
+.read_more_form_div{
+    /* background-color: brown; */
+    width: 84%;
+    height: 450px;
+}
+
+.read_more_form_input1{
+  width: 24%;
+  height: 45px;
+  padding: 4px;
+}
+
+.read_more_form_input2{
+  width: 24%;
+  height: 45px;
+  padding: 4px;
+  margin: 10px;
+}
+
+.read_more_form_textarea{
+    width: 48.7%;
+    height: 220px;
+    padding: 4px;
+}
+
+.read_more_form_btn{
+    background-color: #826A45;
+    width: 14%;
+    height: 55px;
+    border: none;
+    color: whitesmoke;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.sub_info_h4{
+    color: black;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .read_more_container {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .read_more_img_div,
+  .read_more_text1,
+  .read_more_text2,
+  .read_more_text3,
+  .read_more_form_div {
+    width: 100%;
+    height: auto;
+  }
+
+  .read_more_img_div img {
+    width: 100%;
+    height: auto;
+  }
+
+  .read_more_form_input1,
+  .read_more_form_input2,
+  .read_more_form_textarea {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .read_more_form_btn {
+    width: 40%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .read_more_container {
+    padding: 40px 15px;
+  }
+
+  .read_more_p {
+    font-size: 14px;
+  }
+
+  .read_more_form_btn {
+    width: 100%;
+    height: 50px;
+  }
+
+  .read_more_text2 ul {
+    padding-left: 18px;
+  }
+}

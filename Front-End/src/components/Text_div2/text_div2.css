@@ -1,0 +1,50 @@
+/* ============================= */
+/* TEXT DIV 2 (YOUR CODE) */
+/* ============================= */
+
+#text_div2_h5{
+    color: dodgerblue;
+}
+
+#text_div2_h3{
+  font-size: larger;
+  font-weight: bolder;
+}
+
+#text_div2_p{
+    color: gray;
+    white-space: pre-line;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  #text_div2_h3 {
+    font-size: 20px;
+  }
+
+  #text_div2_p {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  #text_div2_h5 {
+    font-size: 14px;
+  }
+
+  #text_div2_h3 {
+    font-size: 18px;
+  }
+
+  #text_div2_p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

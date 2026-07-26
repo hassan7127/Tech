@@ -1,0 +1,66 @@
+/* ============================= */
+/* COUNTER SECTION (YOUR CODE) */
+/* ============================= */
+
+.counter_main_div {
+  background-color: #3362D8;
+  width: 90%;
+  min-height: 230px;
+  margin: 80px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  place-items: center;
+  background-image: url('../../assets/counnter-bg-shape.webp');
+  background-size: cover;
+  background-position: center;
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.counter_box {
+  text-align: center;
+}
+
+.counter_box h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  .counter_main_div {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  .counter_box h2 {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .counter_main_div {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 40px 15px;
+    text-align: center;
+  }
+
+  .counter_box h2 {
+    font-size: 30px;
+  }
+
+  .counter_main_div {
+    font-size: 18px;
+  }
+}

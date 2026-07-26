@@ -1,0 +1,77 @@
+/* ============================= */
+/* TEXT + BUTTON SECTION (YOUR CODE) */
+/* ============================= */
+
+#text_btn_container{
+    height: 225px;
+    /* background-color: greenyellow; */
+    display: flex;
+    justify-content: space-around;
+}
+
+#text_div{
+    width: 45%;
+}
+
+#text_div h2,h4{
+    font-size: 35px;
+}
+
+#text_div_h4{
+    color: dodgerblue;
+}
+
+#btn_div{
+    width: 45%;
+    padding-left: 358px;
+    margin-top: 54px;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  #text_btn_container {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+  }
+
+  #text_div,
+  #btn_div {
+    width: 100%;
+    text-align: center;
+  }
+
+  #btn_div {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  #text_div h2,
+  #text_div h4 {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  #text_btn_container {
+    padding: 30px 15px;
+  }
+
+  #text_div h2,
+  #text_div h4 {
+    font-size: 22px;
+  }
+
+  #btn_div {
+    margin-top: 15px;
+  }
+}

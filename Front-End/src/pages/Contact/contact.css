@@ -1,0 +1,191 @@
+/* ============================= */
+/* CONTACT SECTION (YOUR CODE) */
+/* ============================= */
+
+.contact_upper_div{
+    background-color: #F8F8F8;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 52px;
+}
+
+/* LEFT BOX */
+.contact_upper_left_div{
+    background: #3C72FC;
+    width: 33%;
+    height: 550px;
+    color: whitesmoke;
+    padding: 38px;
+    border-radius: 10px;
+}
+
+/* TEXT INSIDE LEFT BOX */
+.contact_upper_left_div h2{
+    margin-bottom: 12px;
+}
+
+.contact_upper_left_div p{
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e8e8e8;
+}
+
+/* ICON + TEXT ROW */
+.contact_text_icon_main_div{
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 18px;
+}
+
+/* ICON STYLE */
+.contact_i_div{
+    font-size: x-large;
+    margin-top: 3px;
+}
+
+/* TEXT */
+.contact_text_div{
+    color: whitesmoke;
+}
+
+.contact_text_div h4{
+    margin: 0;
+    font-size: 16px;
+}
+
+.contact_text_div p{
+    margin: 2px 0 0 0;
+    font-size: 14px;
+    color: #e6e6e6;
+}
+
+/* SOCIAL ICONS */
+.social_i_div{
+    display: flex;
+    font-size: x-large;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+/* RIGHT SIDE FORM */
+.contact_upper_right_div{
+    width: 51%;
+    height: 550px;
+    padding-left: 33px;
+}
+
+.name_email_inner_div label{
+    font-weight: bolder;
+}
+
+.name_email_div{
+    display: flex;
+    gap: 12px;
+}
+
+.name_email_inner_div input{
+    width: 220px;
+    height: 40px;
+    padding: 4px;
+}
+
+.contact_textarea{
+    width: 452px;
+    height: 230px;
+    padding: 6px;
+}
+
+.contact_textarea_label{
+    font-weight: bolder;
+}
+
+/* MAP */
+.contact_bottom_div{
+    background-color: aquamarine;
+    height: 450px;
+}
+
+.contact_bottom_div iframe{
+    width: 100%;
+    height: 450px;
+}
+
+/* ============================= */
+/* RESPONSIVE (ADDED ONLY) */
+/* ============================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+  .contact_upper_div {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 30px;
+  }
+
+  .contact_upper_left_div,
+  .contact_upper_right_div {
+    width: 90%;
+    height: auto;
+  }
+
+  .contact_upper_right_div {
+    padding-left: 0;
+  }
+
+  .name_email_div {
+    flex-wrap: wrap;
+  }
+
+  .name_email_inner_div input {
+    width: 100%;
+  }
+
+  .contact_textarea {
+    width: 100%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .contact_upper_div {
+    padding: 40px 15px;
+    gap: 20px;
+  }
+
+  .contact_upper_left_div {
+    padding: 25px;
+  }
+
+  .contact_upper_right_div {
+    width: 100%;
+  }
+
+  .name_email_div {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .name_email_inner_div input {
+    width: 100%;
+  }
+
+  .contact_textarea {
+    width: 100%;
+    height: 180px;
+  }
+
+  .contact_bottom_div {
+    height: 300px;
+  }
+
+  .contact_bottom_div iframe {
+    height: 300px;
+  }
+}

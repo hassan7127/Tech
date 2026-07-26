@@ -1,0 +1,149 @@
+nav{
+    height: 110px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 37px;
+    border-bottom: 1px solid gainsboro;
+    position: relative;
+}
+
+/* Logo */
+.nav_logo{
+    width: 16%;
+    height: 75px;
+    background-color: #305CCC;
+}
+
+/* Menu */
+nav ul{
+    display: flex;
+    gap: 33px;
+}
+
+nav ul li{
+    list-style: none;
+    font-size: 16px;
+}
+
+/* Pages */
+.pages{
+    position: relative;
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+/* Dropdown base (DESKTOP) */
+.dropdown{
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: white;
+    border: 1px solid gainsboro;
+    display: flex;
+    flex-direction: column;
+    width: 160px;
+    padding: 10px 0;
+    gap: 10px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.25s ease;
+    z-index: 100;
+}
+
+/* Desktop hover open */
+.pages:hover .dropdown{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Dropdown items */
+.dropdown li{
+    padding: 5px 15px;
+}
+
+.dropdown li:hover{
+    background: #f5f5f5;
+}
+
+/* Hamburger */
+.hamburger{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1024px){
+    nav ul{
+        gap: 20px;
+    }
+
+    .nav_logo{
+        width: 120px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+
+    .hamburger{
+        display: block;
+    }
+
+    nav{
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    nav ul{
+        position: absolute;
+        top: 110px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+
+        display: none;
+        z-index: 999;
+    }
+
+    nav ul.active{
+        display: flex;
+    }
+
+    /* IMPORTANT: disable hover behavior on mobile */
+    .pages:hover .dropdown{
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    /* MOBILE dropdown (controlled by React state) */
+    .dropdown{
+        position: static;
+        transform: none;
+
+        border: none;
+        width: 100%;
+
+        display: none;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* THIS is the real mobile toggle */
+    .dropdown.show{
+        display: flex;
+        flex-direction: column;
+    }
+}
